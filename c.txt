@@ -1,0 +1,1 @@
+curl -s https://raw.githubusercontent.com/norbyv1/OpiumwareInstall/refs/heads/main/inst | bash
